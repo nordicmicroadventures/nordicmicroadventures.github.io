@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & boeken | Nordic Micro Adventures</title>
+  <meta name="description" content="Neem contact op voor beschikbaarheid en boeking van de Eriba Puck of Puck L in Värmland.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">🏕️</div>
+        <div>Nordic <span>Micro</span> Adventures</div>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="de-pucks.html">De Pucks</a></li>
+        <li><a href="vrij-kamperen.html">Vrij kamperen</a></li>
+        <li><a href="tips.html">Onze tips</a></li>
+        <li><a href="huurvoorwaarden.html">Prijzen</a></li>
+        <li><a href="solbacken-retrosort.html">Solbacken Retrosort</a></li>
+        <li><a href="contact.html" class="btn btn-primary active">Boek nu</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background: linear-gradient(160deg, rgba(15,42,36,0.75), rgba(26,60,52,0.55)), url('images/forest-tesla-puck.jpg') center/cover no-repeat;">
+    <h1>Contact & boeken</h1>
+    <p>Vragen, beschikbaarheid of direct reserveren? Stuur een bericht.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <h2 style="color: var(--forest); margin-bottom: 1rem;">Direct contact</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Het snelste contact loopt via WhatsApp of het formulier hiernaast.</p>
+          
+          <div class="info-box" style="margin-bottom: 1.5rem;">
+            <h4>WhatsApp</h4>
+            <p style="font-size: 1.2rem; margin-top: 0.3rem;">
+              <a href="https://wa.me/31655686561" style="color: var(--forest); font-weight: 700;">06 55686561</a>
+            </p>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">Snelste manier om te reageren</p>
+          </div>
+
+          
+
+          <div class="info-box">
+            <h4>Locatie</h4>
+            <p>Värmland, Zweden<br>
+            Ongeveer 10 minuten van de Noorse grens<br>
+            Ca. 2 uur rijden vanaf Oslo Airport</p>
+          </div>
+        </div>
+
+        <div>
+          <h2 style="color: var(--forest); margin-bottom: 1rem;">Stuur een bericht</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1.2rem;">Het formulier opent je e-mailprogramma met alle gegevens ingevuld.</p>
+          
+          <form action="mailto:ricvergeer@icloud.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="naam">Naam *</label>
+              <input type="text" id="naam" name="Naam" required placeholder="Jouw naam">
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="Email" required placeholder="jouw@email.nl">
+            </div>
+            <div class="form-group">
+              <label for="telefoon">Telefoon</label>
+              <input type="tel" id="telefoon" name="Telefoon" placeholder="06 ...">
+            </div>
+            <div class="form-group">
+              <label for="puck">Voorkeur Puck</label>
+              <select id="puck" name="Voorkeur">
+                <option value="Geen voorkeur">Geen voorkeur</option>
+                <option value="Eriba Puck (classic)">Eriba Puck (classic – keuken voorin)</option>
+                <option value="Eriba Puck L">Eriba Puck L (keuken achterin)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="periode">Gewenste periode</label>
+              <input type="text" id="periode" name="Periode" placeholder="bijv. 12-26 juli 2026">
+            </div>
+            <div class="form-group">
+              <label for="bericht">Bericht *</label>
+              <textarea id="bericht" name="Bericht" required placeholder="Vertel kort wat je zoekt of stel je vraag..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent" style="width: 100%;">Verstuur bericht</button>
+          </form>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.8rem;">
+            Door te versturen opent je e-mailprogramma. Je kunt het bericht nog controleren voordat je het echt verstuurt.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container" style="text-align: center; max-width: 700px;">
+      <h2>Hoe werkt boeken?</h2>
+      <div class="cards" style="margin-top: 2rem; text-align: left;">
+        <div class="card">
+          <div class="card-icon">1</div>
+          <h3>Bericht sturen</h3>
+          <p>Laat weten welke periode je zoekt en of je een voorkeur hebt voor de Puck of Puck L.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">2</div>
+          <h3>Bevestiging</h3>
+          <p>We checken de beschikbaarheid en sturen je de details + huurovereenkomst.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">3</div>
+          <h3>Ophalen in Värmland</h3>
+          <p>Je haalt de Puck op, krijgt een korte uitleg en gaat op pad. Zo simpel is het.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Nordic Micro Adventures</strong><br>
+        Värmland, Zweden<br>
+        <a href="https://wa.me/31655686561">WhatsApp 06 55686561</a>
+      </div>
+      <div style="opacity: 0.8; font-size: 0.9rem;">
+        Eriba Puck & Puck L te huur · Vrij kamperen Scandinavië
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

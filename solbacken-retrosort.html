@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solbacken Retrosort | Nordic Micro Adventures</title>
+  <meta name="description" content="Ontdek de stilte van Finnskogen: Solbacken Retrosort, een retro huisje uit de jaren 50 met modern comfort in Värmland, dicht bij de Noorse grens.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .solbacken-outside {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin: 2rem 0 2.5rem;
+    }
+    .solbacken-outside .solbacken-photo img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .solbacken-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .solbacken-photo {
+      margin: 0;
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      background: #e8e2d6;
+    }
+    .solbacken-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+    .solbacken-photo-portrait {
+      grid-row: span 1;
+    }
+    .solbacken-photo-portrait img {
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+    .solbacken-photo figcaption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1.4rem 1rem 0.8rem;
+      background: linear-gradient(transparent, rgba(15,42,36,0.85));
+      color: white;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    @media (max-width: 700px) {
+      .solbacken-gallery { grid-template-columns: 1fr; }
+      .solbacken-outside { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">🏕️</div>
+        <div>Nordic <span>Micro</span> Adventures</div>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="de-pucks.html">De Pucks</a></li>
+        <li><a href="vrij-kamperen.html">Vrij kamperen</a></li>
+        <li><a href="tips.html">Onze tips</a></li>
+        <li><a href="huurvoorwaarden.html">Prijzen</a></li>
+        <li><a href="solbacken-retrosort.html" class="active">Solbacken Retrosort</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Boek nu</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background: linear-gradient(160deg, rgba(15,42,36,0.72), rgba(26,60,52,0.55)), url('images/solbacken-keuken.jpg') center/cover no-repeat;">
+    <h1>Solbacken Retrosort</h1>
+    <p>Ontdek de stilte van Finnskogen – retro huisje uit de jaren 50 met modern comfort</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2 style="color: var(--forest); margin-bottom: 1rem;">Welkom in Finnskogen</h2>
+          <p style="margin-bottom: 1rem;">Welkom in ons charmante jaren-50 huisje midden in de ongerepte natuur van Värmland, in het hart van Finnskogen, op steenworp afstand van de Noorse grens. Hier ervaar je het echte Zweden: diepe bossen, kabbelende beekjes en een rust die je bijna fysiek voelt.</p>
+          <p>Het huisje heeft de warme, nostalgische sfeer van vroeger, maar wel met alle luxe van nu. Een fijne badkamer met toilet en warm water, en een warmtepomp die het huisje heerlijk behaaglijk houdt, ook op de koudste winterdagen. Ideaal voor wie even helemaal wil ontspannen, mediteren, een boek schrijven of gewoon met een goed glas naar de vogels luisteren.</p>
+        </div>
+        <div>
+          <img src="images/solbacken-huiskamer.jpg" alt="De huiskamer van Solbacken Retrosort, met banken en uitzicht op de sneeuw" style="width:100%; border-radius: var(--radius); box-shadow: var(--shadow-lg);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="split">
+        <div>
+          <img src="images/solbacken-slaapkamer.jpg" alt="Slaapkamer van Solbacken Retrosort met een tweepersoonsbed" style="width:100%; border-radius: var(--radius); box-shadow: var(--shadow-lg);">
+        </div>
+        <div>
+          <h2 style="color: var(--forest); margin-bottom: 0.5rem;">Binnen vind je:</h2>
+          <ul class="feature-list">
+            <li>Een gezellige huiskamer en keuken</li>
+            <li>Twee slaapkamers met in totaal 4 vaste bedden (twee tweepersoonsbedden en een stapelbed)</li>
+            <li>Een ombouwbare bank die als extra slaapplaats kan dienen (maximaal 6 personen, maar met 4 of 5 is het écht het fijnst)</li>
+          </ul>
+          <p style="margin-top: 1.4rem;">Buiten geniet je van een grote, overdekte veranda en een royale, zonnige groene tuin – perfect om ’s ochtends met een koffie te ontwaken of ’s avonds languit te liggen kijken naar de sterrenhemel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 1000px;">
+      <div class="section-header">
+        <h2>Zomer en winter in Finnskogen</h2>
+      </div>
+      <p style="margin-bottom: 1rem;">In de zomer wacht het water op je: zwemmen in een van de heldere meren, SUP-pen, wandelen door de bossen of op pad met de gravel- of mountainbike. In de winter verandert het landschap in een waar sprookje. Skiën (langlauf, toerski of gewoon lekker door de sneeuw ploegen), schaatsen, een huskytocht maken of op avontuur gaan met de sneeuwscooter of op sneeuwschoenen. Alles is hier mogelijk.</p>
+      <div class="solbacken-outside">
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-buiten-zomer.jpg" alt="Het rode huisje van Solbacken Retrosort met de overdekte veranda en de groene tuin in de zomer">
+          <figcaption>Buiten in de zomer</figcaption>
+        </figure>
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-buiten-winter.jpg" alt="Het rode huisje van Solbacken Retrosort met de overdekte veranda in de sneeuw, bij een lage winterzon">
+          <figcaption>Buiten in de winter</figcaption>
+        </figure>
+      </div>
+      <p style="margin-bottom: 1rem;">Wil je vanuit dit fijne basiskamp verder op ontdekkingstocht door Zweden of de grensstreek? Vraag gerust naar de mogelijkheden om onze Eriba Touring micro-caravan te huren. Zo ontdek je nóg meer van deze prachtige omgeving.</p>
+      <p>Of je nu komt voor de ultieme rust, de natuur of de winterse avonturen: hier voelt het alsof de tijd even stilstaat. We kijken ernaar uit je te verwelkomen in ons stukje Finnskogen.</p>
+      <div class="section-header" style="margin-top: 3rem; margin-bottom: 1.5rem;">
+        <h2>Een kijkje in het huisje</h2>
+      </div>
+      <div class="solbacken-gallery">
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-keuken.jpg" alt="De retro keuken van Solbacken Retrosort met groene kastjes en een gedekte eettafel">
+          <figcaption>De keuken</figcaption>
+        </figure>
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-huiskamer.jpg" alt="De huiskamer van Solbacken Retrosort met banken en uitzicht op de sneeuw">
+          <figcaption>De huiskamer</figcaption>
+        </figure>
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-stapelbed.jpg" alt="Slaapkamer van Solbacken Retrosort met een houten stapelbed">
+          <figcaption>Slaapkamer met stapelbed</figcaption>
+        </figure>
+        <figure class="solbacken-photo">
+          <img src="images/solbacken-slaapkamer.jpg" alt="Slaapkamer van Solbacken Retrosort met een tweepersoonsbed">
+          <figcaption>Slaapkamer met tweepersoonsbed</figcaption>
+        </figure>
+        <figure class="solbacken-photo solbacken-photo-portrait">
+          <img src="images/solbacken-fornuis.jpg" alt="Retro Husqvarna-fornuis in de keuken van Solbacken Retrosort">
+          <figcaption>Het retro fornuis</figcaption>
+        </figure>
+        <figure class="solbacken-photo solbacken-photo-portrait">
+          <img src="images/solbacken-keukendetail.jpg" alt="Aanrecht in Solbacken Retrosort met een groene broodtrommel en retro details">
+          <figcaption>Retro details in de keuken</figcaption>
+        </figure>
+      </div>
+      <div style="text-align: center; margin-top: 2.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-accent">Neem contact op</a>
+        <a href="de-pucks.html" class="btn btn-outline-dark">Bekijk de Pucks</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Nordic Micro Adventures</strong><br>
+        Värmland, Zweden<br>
+        <a href="https://wa.me/31655686561">WhatsApp 06 55686561</a>
+      </div>
+      <div style="opacity: 0.8; font-size: 0.9rem;">
+        Eriba Puck &amp; Puck L te huur · Vrij kamperen Scandinavië
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
