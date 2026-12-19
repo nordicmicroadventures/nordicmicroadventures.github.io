@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inspiratieroutes | Nordic Micro Adventures</title>
+  <meta name="description" content="Inspiratieroutes van 1 en 2 weken vanuit Bograngen, Värmland: natuur en cultuur in Zweden en Noorwegen, van Dalarna tot de fjorden, de Wildernisroute en de Lofoten.">
+  <link rel="canonical" href="https://nordicmicroadventures.github.io/routes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Nordic Micro Adventures">
+  <meta property="og:title" content="Inspiratieroutes | Nordic Micro Adventures">
+  <meta property="og:description" content="Inspiratieroutes van 1 en 2 weken vanuit Bograngen, Värmland: natuur en cultuur in Zweden en Noorwegen, van Dalarna tot de fjorden, de Wildernisroute en de Lofoten.">
+  <meta property="og:url" content="https://nordicmicroadventures.github.io/routes.html">
+  <meta property="og:image" content="https://nordicmicroadventures.github.io/images/mountain-road.jpg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="f7375352-8cdc-4787-8453-8c76b0b6956c"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">🏕️</div>
+        <div>Nordic <span>Micro</span> Adventures</div>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="de-pucks.html">De Pucks</a></li>
+        <li><a href="vrij-kamperen.html">Vrij kamperen</a></li>
+        <li><a href="tips.html">Onze tips</a></li>
+        <li><a href="routes.html" class="active">Inspiratieroutes</a></li>
+        <li><a href="huurvoorwaarden.html">Prijzen</a></li>
+        <li><a href="solbacken-retrosort.html">Solbacken Retrosort</a></li>
+        <li><a href="wie-zijn-wij.html">Wie zijn wij</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Boek nu</a></li>
+      </ul>
+    </div>
+  </header>
+  <section class="page-hero">
+    <h1>Inspiratieroutes vanuit Bograngen</h1>
+    <p>Inspiratieroutes van 1 en 2 weken door Zweden en Noorwegen</p>
+  </section>
+
+  <section class="section" id="kaart" style="padding-bottom: 2rem;">
+    <div class="container">
+      <div class="freedom-note">
+        <div class="freedom-icon">🧭</div>
+        <div>
+          <h3>Dit zijn alleen inspiratietips: niets moet!</h3>
+          <p>Met een Puck achter de auto ben je helemaal vrij. Kies je eigen route, blijf een paar dagen langer staan op dat ene mooie plekje aan het meer, of rijd een totaal andere kant op. Deze routes zijn bedoeld om je op ideeën te brengen. Jij bepaalt waar het avontuur naartoe gaat.</p>
+        </div>
+      </div>
+      <div class="jump-links">
+        <a href="#een-week" class="btn btn-outline-dark">Naar 1-weekroutes ↓</a>
+        <a href="#twee-weken" class="btn btn-outline-dark">Naar 2-wekenroutes ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="een-week">
+    <div class="container">
+      <div class="section-header">
+        <h2>Inspiratieroutes van 1 week</h2>
+        <p>Vier ontspannen rondjes vanuit Bograngen. Afstanden zijn echte rij-afstanden, inclusief de terugweg.</p>
+      </div>
+      <div class="route-map-wrap" id="map-1w-wrap">
+      <div class="filter-row" data-map="map-1w">
+        <button class="route-filter active" data-route="all">Alle 4</button>
+        <button class="route-filter" data-route="1"><span class="dot" style="background:#2f7d4f"></span>1 · Värmland &amp; Dalarna</button>
+        <button class="route-filter" data-route="2"><span class="dot" style="background:#2b6cb0"></span>2 · Oost-Noorwegen</button>
+        <button class="route-filter" data-route="3"><span class="dot" style="background:#b0413e"></span>3 · Fjorden &amp; hoogvlaktes</button>
+        <button class="route-filter" data-route="4"><span class="dot" style="background:#8a5a9e"></span>4 · Meren &amp; kanalen</button>
+      </div>
+      <div id="map-1w" class="route-map" role="region" aria-label="Kaart met routes"></div>
+      <div class="map-legend">
+        <span><span class="legend-pin" style="background:#1a3c34"></span>Startpunt Bograngen</span>
+        <span><span class="legend-pin" style="background:#3d8b5a"></span>Natuur</span>
+        <span><span class="legend-pin" style="background:#c17f59"></span>Cultuur</span>
+        <span>Lijnen volgen de echte wegen.</span>
+      </div>
+      </div>
+      <div class="route-cards">
+        <article class="route-card" id="route-1" style="border-top-color: #2f7d4f;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#2f7d4f;color:#fff;">Route 1 · 1 week · Zweden</span>
+            <h3 style="margin-top:0.6rem;">Rondje Värmland &amp; Dalarna</h3>
+            <div class="route-meta"><span>~880 km rijden</span><span>±16 uur achter het stuur</span><span>7 dagen · rustig tempo</span></div>
+            <p style="color: var(--text-muted);">Het klassieke Zweden uit de boekjes: rode huisjes, eindeloze meren, Dalapaardjes en Zwedens hoogste waterval. Korte afstanden en overal mooie plekken aan het water.</p>
+            <ul class="route-days">
+              <li><b>Dag 1</b>Bograngen → Finnskogen → Torsby: bosfins erfgoed, overnachten aan het Frykenmeer.</li>
+              <li><b>Dag 2</b>Langs het Frykenmeer naar Mårbacka, het landgoed van Selma Lagerlöf.</li>
+              <li><b>Dag 3</b>Naar Dalarna: Rättvik en de houten steiger over het Siljanmeer.</li>
+              <li><b>Dag 4</b>Rondje Siljan: Tällberg, Nusnäs (Dalapaardjes) en Mora.</li>
+              <li><b>Dag 5</b>Via Älvdalen naar Fulufjället Nationaal Park.</li>
+              <li><b>Dag 6</b>Wandelen naar Njupeskär, daarna fjällsfeer in Sälen.</li>
+              <li><b>Dag 7</b>Door het stille Klarälvdalen terug naar Bograngen.</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-cultuur">Cultuur</span>Finnskogen &amp; Lekvattnet <span class="tag tag-natuur">Natuur</span>Torsby &amp; Fryken <span class="tag tag-cultuur">Cultuur</span>Mårbacka (Selma Lagerlöf) <span class="tag tag-natuur">Natuur</span>Rättvik &amp; Siljanmeer <span class="tag tag-cultuur">Cultuur</span>Mora &amp; Nusnäs <span class="tag tag-natuur">Natuur</span>Fulufjället &amp; Njupeskär <span class="tag tag-natuur">Natuur</span>Sälen <span class="tag tag-natuur">Natuur</span>Klarälvdalen</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Lekvattnet,+Sweden/Torsby,+Sweden/M%C3%A5rbacka,+Sunne,+Sweden/R%C3%A4ttvik,+Sweden/Mora,+Sweden/Njupesk%C3%A4r,+Sweden/S%C3%A4len,+Sweden/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="1">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+        <article class="route-card" id="route-2" style="border-top-color: #2b6cb0;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#2b6cb0;color:#fff;">Route 2 · 1 week · Noorwegen</span>
+            <h3 style="margin-top:0.6rem;">Noorse bergen, hout &amp; erfgoed</h3>
+            <div class="route-meta"><span>~1.000 km rijden</span><span>±17 uur achter het stuur</span><span>7 dagen · gemiddeld tempo</span></div>
+            <p style="color: var(--text-muted);">Oost-Noorwegen is voor veel Nederlanders nog onontdekt, en dat is precies de charme: het Femundmeer, het houten UNESCO-stadje Røros en de landschapsroute door Rondane.</p>
+            <ul class="route-days">
+              <li><b>Dag 1</b>Bograngen → over de grens naar Trysil, kamperen aan de rivier.</li>
+              <li><b>Dag 2</b>Langs het Femundmeer naar Femundsmarka: kano, rendieren en wildernis.</li>
+              <li><b>Dag 3</b>Røros: houten mijnwerkersstadje op de UNESCO-lijst.</li>
+              <li><b>Dag 4</b>Via Folldal over de Nasjonal turistveg Rondane.</li>
+              <li><b>Dag 5</b>Wandeldag in Rondane, daarna door het Gudbrandsdal.</li>
+              <li><b>Dag 6</b>Lillehammer: Maihaugen en de olympische schans.</li>
+              <li><b>Dag 7</b>Via Elverum en vesting Kongsvinger terug naar Bograngen.</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-natuur">Natuur</span>Trysil <span class="tag tag-natuur">Natuur</span>Femundsmarka Nationaal Park <span class="tag tag-cultuur">Cultuur</span>Røros <span class="tag tag-natuur">Natuur</span>Rondane Nationaal Park <span class="tag tag-cultuur">Cultuur</span>Maihaugen, Lillehammer <span class="tag tag-cultuur">Cultuur</span>Norsk Skogmuseum, Elverum <span class="tag tag-cultuur">Cultuur</span>Vesting Kongsvinger</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Trysil,+Norway/Femundsmarka,+Norway/R%C3%B8ros,+Norway/Mysuseter,+Norway/Maihaugen,+Lillehammer,+Norway/Norsk+Skogmuseum,+Elverum,+Norway/Kongsvinger+festning,+Norway/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="2">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+        <article class="route-card" id="route-3" style="border-top-color: #b0413e;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#b0413e;color:#fff;">Route 3 · 1 week · Noorwegen</span>
+            <h3 style="margin-top:0.6rem;">Fjorden &amp; hoogvlaktes</h3>
+            <div class="route-meta"><span>~1.000 km rijden</span><span>±18 uur achter het stuur</span><span>7 dagen · actiever tempo, 2 lange reisdagen</span></div>
+            <p style="color: var(--text-muted);">De &#x27;wow&#x27;-week: over de Valdresflye en het Sognefjellet, de hoogste bergweg van Noord-Europa, naar de Sognefjord. Dankzij de lichte Puck blijven passen en haarspeldbochten ontspannen.</p>
+            <ul class="route-days">
+              <li><b>Dag 1</b>Bograngen → Gjøvik → Valdres. Lange reisdag, mooie aankomst aan het meer.</li>
+              <li><b>Dag 2</b>Over de Valdresflye naar Lom met de staafkerk.</li>
+              <li><b>Dag 3</b>Sognefjellet, afdalen naar Skjolden aan de Lusterfjord.</li>
+              <li><b>Dag 4</b>Rustdag aan het fjord, met het pontje naar de staafkerk van Urnes.</li>
+              <li><b>Dag 5</b>Naar Aurland en uitzichtpunt Stegastein.</li>
+              <li><b>Dag 6</b>Staafkerk Borgund en het Hallingdal.</li>
+              <li><b>Dag 7</b>Terug naar Bograngen (lange reisdag).</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-cultuur">Cultuur</span>Valdres &amp; Fagernes <span class="tag tag-natuur">Natuur</span>Valdresflye <span class="tag tag-cultuur">Cultuur</span>Staafkerk Lom <span class="tag tag-natuur">Natuur</span>Sognefjellet <span class="tag tag-cultuur">Cultuur</span>Staafkerk Urnes <span class="tag tag-natuur">Natuur</span>Stegastein, Aurlandsfjord <span class="tag tag-cultuur">Cultuur</span>Staafkerk Borgund <span class="tag tag-cultuur">Cultuur</span>Gol, Hallingdal</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Fagernes,+Norway/Valdresflye,+Norway/Lom+stavkyrkje,+Norway/Sognefjellet,+Norway/Urnes+stavkyrkje,+Norway/Stegastein,+Aurland,+Norway/Borgund+stavkyrkje,+Norway/Gol,+Norway/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="3">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+        <article class="route-card" id="route-4" style="border-top-color: #8a5a9e;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#8a5a9e;color:#fff;">Route 4 · 1 week · Zweden</span>
+            <h3 style="margin-top:0.6rem;">Meren, kanalen &amp; westkustgevoel</h3>
+            <div class="route-meta"><span>~880 km rijden</span><span>±18 uur achter het stuur</span><span>7 dagen · slow travel</span></div>
+            <p style="color: var(--text-muted);">Een heerlijk rustige route voor wie vooral wil peddelen, zwemmen en kijken: de sluizen van het Dalslands kanaal en het sprookjeskasteel Läckö aan het Vänermeer.</p>
+            <ul class="route-days">
+              <li><b>Dag 1</b>Bograngen → Arvika aan het Glafsfjorden.</li>
+              <li><b>Dag 2</b>Glaskogen: meren, kanoën en bosplekjes.</li>
+              <li><b>Dag 3</b>Dalsland: aquaduct en sluizen van Håverud.</li>
+              <li><b>Dag 4</b>Langs het Vänermeer naar Läckö slott.</li>
+              <li><b>Dag 5</b>Kinnekulle en het oude stadje Mariestad.</li>
+              <li><b>Dag 6</b>Langs het Vänermeer naar Karlstad.</li>
+              <li><b>Dag 7</b>Langs de Klarälven terug naar Bograngen.</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-cultuur">Cultuur</span>Arvika &amp; Rackstad <span class="tag tag-natuur">Natuur</span>Glaskogen <span class="tag tag-cultuur">Cultuur</span>Håverud aquaduct <span class="tag tag-cultuur">Cultuur</span>Läckö slott <span class="tag tag-natuur">Natuur</span>Kinnekulle <span class="tag tag-cultuur">Cultuur</span>Karlstad</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Arvika,+Sweden/Glaskogen,+Sweden/H%C3%A5verud,+Sweden/L%C3%A4ck%C3%B6+slott,+Sweden/Kinnekulle,+Sweden/Karlstad,+Sweden/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="4">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="twee-weken">
+    <div class="container">
+      <div class="section-header">
+        <h2>Inspiratieroutes van 2 weken</h2>
+        <p>Meer tijd? Dan liggen de fjorden van Bergen en Stavanger, de Wildernisroute en zelfs de Lofoten binnen bereik.</p>
+      </div>
+      <div class="route-map-wrap" id="map-2w-wrap">
+      <div class="filter-row" data-map="map-2w">
+        <button class="route-filter active" data-route="all">Alle 3</button>
+        <button class="route-filter" data-route="5"><span class="dot" style="background:#d97706"></span>5 · Bergen &amp; Stavanger</button>
+        <button class="route-filter" data-route="6"><span class="dot" style="background:#0f766e"></span>6 · Wildernisroute</button>
+        <button class="route-filter" data-route="7"><span class="dot" style="background:#be185d"></span>7 · Lofoten</button>
+      </div>
+      <div id="map-2w" class="route-map" role="region" aria-label="Kaart met routes"></div>
+      <div class="map-legend">
+        <span><span class="legend-pin" style="background:#1a3c34"></span>Startpunt Bograngen</span>
+        <span><span class="legend-pin" style="background:#3d8b5a"></span>Natuur</span>
+        <span><span class="legend-pin" style="background:#c17f59"></span>Cultuur</span>
+        <span>Lijnen volgen de echte wegen (stippellijn = veerboot).</span>
+      </div>
+      </div>
+      <div class="route-cards">
+        <article class="route-card" id="route-5" style="border-top-color: #d97706;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#d97706;color:#fff;">Route 5 · 2 weken · Noorwegen</span>
+            <h3 style="margin-top:0.6rem;">Fjorden, Bergen &amp; Stavanger</h3>
+            <div class="route-meta"><span>~1.600 km rijden</span><span>±28 uur achter het stuur</span><span>14 dagen · ruim de tijd voor fjorden en steden</span></div>
+            <p style="color: var(--text-muted);">Het Noorwegen van de ansichtkaarten: de Aurlandsfjord en Flåm, het Hanzestadje Bryggen in Bergen, de bloeiende Hardangerfjord en de Preikestolen boven de Lysefjord. Met twee weken heb je tijd voor stad én natuur.</p>
+            <ul class="route-days">
+              <li><b>Dag 1–2</b>Bograngen → Hallingdal → staafkerk Borgund, via de Lærdalstunnel naar het fjordland.</li>
+              <li><b>Dag 3–4</b>Flåm en de Aurlandsfjord: Stegastein, de Flåmsbana of een fjordtocht.</li>
+              <li><b>Dag 5–6</b>Bergen: Bryggen, de vismarkt en de Fløyen; kamperen net buiten de stad.</li>
+              <li><b>Dag 7–8</b>Langs de Hardangerfjord naar Odda, wandeldag (Trolltunga of Folgefonna).</li>
+              <li><b>Dag 9</b>Via staafkerk Røldal naar de kust.</li>
+              <li><b>Dag 10–11</b>Stavanger en de Preikestolen boven de Lysefjord.</li>
+              <li><b>Dag 12–14</b>Door het Setesdal en Telemark (staafkerk Heddal) terug naar Bograngen.</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-cultuur">Cultuur</span>Staafkerk Borgund <span class="tag tag-natuur">Natuur</span>Flåm &amp; Aurlandsfjord <span class="tag tag-cultuur">Cultuur</span>Bergen (Bryggen) <span class="tag tag-natuur">Natuur</span>Hardangerfjord (Norheimsund) <span class="tag tag-natuur">Natuur</span>Odda &amp; Trolltunga <span class="tag tag-cultuur">Cultuur</span>Staafkerk Røldal <span class="tag tag-cultuur">Cultuur</span>Stavanger <span class="tag tag-natuur">Natuur</span>Preikestolen &amp; Lysefjord <span class="tag tag-cultuur">Cultuur</span>Setesdal <span class="tag tag-cultuur">Cultuur</span>Staafkerk Heddal</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Borgund+stavkyrkje,+Norway/Fl%C3%A5m,+Norway/Bryggen,+Bergen,+Norway/Norheimsund,+Norway/Odda,+Norway/Stavanger,+Norway/Preikestolen,+Norway/Heddal+stavkyrkje,+Norway/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="5">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+        <article class="route-card" id="route-6" style="border-top-color: #0f766e;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#0f766e;color:#fff;">Route 6 · 2 weken · Zweden</span>
+            <h3 style="margin-top:0.6rem;">De Wildernisroute &amp; Trollvägen</h3>
+            <div class="route-meta"><span>~1.760 km rijden</span><span>±28 uur achter het stuur</span><span>14 dagen · ontspannen, veel natuur</span></div>
+            <p style="color: var(--text-muted);">Hét Zweedse roadtrip-avontuur: eerst de mysterieuze Trollvägen bij Idre, dan Jämtland en de beroemde Vildmarksvägen over de kale Stekenjokk-hoogvlakte, langs watervallen en Samische kerkdorpen.</p>
+            <ul class="route-days">
+              <li><b>Dag 1–2</b>Bograngen → Idre: de Trollvägen op Nipfjället en een eerste nacht in het fjäll.</li>
+              <li><b>Dag 3–4</b>Over de Flatruet (hoogste weg van Zweden) naar Funäsdalen en Jämtland.</li>
+              <li><b>Dag 5</b>Östersund en het Storsjön, met Jamtli.</li>
+              <li><b>Dag 6–7</b>Start van de Vildmarksvägen in Strömsund, door naar Hällingsåfallet en Gäddede.</li>
+              <li><b>Dag 8–9</b>Over de Stekenjokk-hoogvlakte naar het Samische kerkdorp Fatmomakke en Vilhelmina.</li>
+              <li><b>Dag 10–12</b>Via de Inlandsvägen zuidwaarts naar Sveg en Orsa.</li>
+              <li><b>Dag 13–14</b>Langs het Siljanmeer en door Värmland terug naar Bograngen.</li>
+            </ul>
+            <div class="route-note">⚠️ De Stekenjokk-pas op de Vildmarksvägen is meestal alleen open van begin juni tot half oktober.</div>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-natuur">Natuur</span>Trollvägen bij Idre <span class="tag tag-natuur">Natuur</span>Idre &amp; Nipfjället <span class="tag tag-natuur">Natuur</span>Funäsdalen <span class="tag tag-cultuur">Cultuur</span>Östersund <span class="tag tag-cultuur">Cultuur</span>Strömsund <span class="tag tag-natuur">Natuur</span>Hällingsåfallet <span class="tag tag-cultuur">Cultuur</span>Gäddede <span class="tag tag-natuur">Natuur</span>Stekenjokk <span class="tag tag-cultuur">Cultuur</span>Fatmomakke <span class="tag tag-cultuur">Cultuur</span>Vilhelmina <span class="tag tag-cultuur">Cultuur</span>Sveg <span class="tag tag-natuur">Natuur</span>Orsa &amp; Siljan</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/Nipfj%C3%A4llet,+Idre,+Sweden/Fun%C3%A4sdalen,+Sweden/%C3%96stersund,+Sweden/Str%C3%B6msund,+Sweden/H%C3%A4llings%C3%A5fallet,+Sweden/G%C3%A4ddede,+Sweden/Stekenjokk,+Sweden/Fatmomakke,+Sweden/Vilhelmina,+Sweden/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="6">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+        <article class="route-card" id="route-7" style="border-top-color: #be185d;">
+          <div class="route-card-body">
+            <span class="model-tag" style="background:#be185d;color:#fff;">Route 7 · 2 weken · Noorwegen & Zweden</span>
+            <h3 style="margin-top:0.6rem;">Expeditie naar de Lofoten</h3>
+            <div class="route-meta"><span>~3.000 km rijden</span><span>±47 uur achter het stuur</span><span>14 dagen · droomrit met flink wat kilometers</span></div>
+            <p style="color: var(--text-muted);">De ultieme droomrit naar boven de poolcirkel: langs de Noorse kust naar Bodø, met de veerboot naar de Lofoten met spitse pieken, witte stranden en vissersdorpjes, en via Lapland en de Zweedse Inlandsvägen terug.</p>
+            <ul class="route-days">
+              <li><b>Dag 1–2</b>Bograngen → Røros → Trondheim met de Nidarosdom.</li>
+              <li><b>Dag 3–4</b>Over de E6 naar Mo i Rana en over de poolcirkel.</li>
+              <li><b>Dag 5</b>Saltstraumen en Bodø, veerboot naar Moskenes.</li>
+              <li><b>Dag 6–8</b>De Lofoten: Reine, Nusfjord, Henningsvær, witte stranden en bergwandelingen.</li>
+              <li><b>Dag 9</b>Via de bruggen van de E10 naar Narvik.</li>
+              <li><b>Dag 10–11</b>Lapland: Abisko en Jokkmokk.</li>
+              <li><b>Dag 12–14</b>Over de Zweedse Inlandsvägen (E45) via Arvidsjaur, Östersund en Mora terug naar Bograngen.</li>
+            </ul>
+            <div class="route-note">⚠️ Eerlijk is eerlijk: dit is een flinke droomrit voor wie graag kilometers maakt. Heb je de tijd, trek er dan gerust 2 à 3 weken voor uit. Reserveer de veerboot Bodø–Moskenes in de zomer op tijd.</div>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.2rem;"><strong>Hoogtepunten:</strong> <span class="tag tag-cultuur">Cultuur</span>Røros <span class="tag tag-cultuur">Cultuur</span>Trondheim (Nidarosdom) <span class="tag tag-natuur">Natuur</span>Mo i Rana &amp; poolcirkel <span class="tag tag-natuur">Natuur</span>Saltstraumen <span class="tag tag-cultuur">Cultuur</span>Bodø <span class="tag tag-natuur">Natuur</span>Reine <span class="tag tag-cultuur">Cultuur</span>Nusfjord <span class="tag tag-cultuur">Cultuur</span>Henningsvær <span class="tag tag-cultuur">Cultuur</span>Narvik <span class="tag tag-natuur">Natuur</span>Abisko <span class="tag tag-cultuur">Cultuur</span>Jokkmokk <span class="tag tag-cultuur">Cultuur</span>Arvidsjaur <span class="tag tag-cultuur">Cultuur</span>Östersund <span class="tag tag-cultuur">Cultuur</span>Mora</p>
+            <div class="route-actions">
+              <a href="https://www.google.com/maps/dir/Bograngen,+Sweden/R%C3%B8ros,+Norway/Trondheim,+Norway/Mo+i+Rana,+Norway/Bod%C3%B8,+Norway/Reine,+Norway/Henningsv%C3%A6r,+Norway/Narvik,+Norway/Jokkmokk,+Sweden/%C3%96stersund,+Sweden/Bograngen,+Sweden" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Open route in Google Maps</a>
+              <button class="btn btn-outline-dark route-show" data-route="7">Toon op de kaart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="info-box" style="margin-top: 2rem;">
+        <h4>Goed om te weten</h4>
+        <p>Met een caravan rijd je in Zweden en Noorwegen maximaal 80 km/u, dus neem de tijd. Een paar bergwegen (zoals Sognefjellet, Valdresflye en Stekenjokk) zijn alleen ongeveer van juni tot oktober open. Bij het ophalen geven we je graag actuele tips over overnachtingsplekken, veerponten en tolwegen (AutoPASS) mee.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container" style="text-align: center;">
+      <h2>Welke kant ga jij op?</h2>
+      <p style="margin: 1rem 0 1.5rem; color: var(--text-muted);">De Pucks staan klaar in Värmland, de route bepaal je zelf.</p>
+      <a href="contact.html" class="btn btn-accent">Beschikbaarheid checken</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Nordic Micro Adventures</strong><br>
+        Värmland, Zweden<br>
+        <a href="https://wa.me/31655686561" target="_blank" rel="noopener noreferrer">WhatsApp 06 55686561</a>
+      </div>
+      <div style="opacity: 0.8; font-size: 0.9rem;">
+        Eriba Puck & Puck L te huur · Vrij kamperen Scandinavië
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/routes-data.js"></script>
+<script src="js/routes-map.js"></script>
+</body>
+</html>
