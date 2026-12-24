@@ -571,3 +571,20 @@ a:hover { color: var(--terracotta); }
 .route-note { background: #fff7ef; border-left: 4px solid var(--terracotta); border-radius: 8px; padding: 0.7rem 1rem; font-size: 0.92rem; margin: -0.4rem 0 1.2rem; }
 .jump-links { display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; }
 .route-map-wrap { margin-bottom: 2.5rem; scroll-margin-top: 90px; }
+
+
+/* Retro caravan icon (replaces the 🚐 minibus emoji) */
+.caravan-icon {
+  display: inline-block;
+  height: 1.25em;
+  width: auto;
+  vertical-align: -0.22em;
+}
+.card-icon .caravan-icon {
+  height: 1.45em;
+  vertical-align: middle;
+}
+h3 .caravan-icon {
+  margin-right: 0.3em;
+}
+
